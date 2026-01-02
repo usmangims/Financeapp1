@@ -1,0 +1,8 @@
+{
+  "description": "GIMS Finance Management System - SPA Version",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "02 Jan-2025"
+}
